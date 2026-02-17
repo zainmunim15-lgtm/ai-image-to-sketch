@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Image to Sketch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎨 AI Image to Sketch</h1>
+
+  <input type="file" id="image" accept="image/*">
+  <button onclick="generate()">Generate Sketch</button>
+
+  <div class="loading" id="loading" style="display:none;">
+    ⏳ Processing...
+  </div>
+
+  <img id="result" style="display:none; max-width:100%; margin-top:20px;">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

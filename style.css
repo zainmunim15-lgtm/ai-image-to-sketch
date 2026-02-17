@@ -1,0 +1,44 @@
+body{
+  background:#0f172a;
+  color:white;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  background:#111827;
+  padding:30px;
+  border-radius:16px;
+  width:320px;
+  text-align:center;
+}
+
+input, button{
+  width:100%;
+  margin-top:15px;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+}
+
+button{
+  background:#6366f1;
+  color:white;
+  cursor:pointer;
+}
+
+.loading{
+  display:none;
+  margin-top:15px;
+  color:#a5b4fc;
+}
+
+img{
+  margin-top:20px;
+  width:100%;
+  display:none;
+  border-radius:12px;
+}
